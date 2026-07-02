@@ -1,0 +1,200 @@
+/* ===========================
+   Reset
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+/* ===========================
+   Page Layout
+=========================== */
+
+body{
+    min-height:100vh;
+    background:#f4f7fb;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* ===========================
+   Containers
+=========================== */
+
+.container{
+    width:90%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.card{
+    width:90%;
+    max-width:600px;
+
+    background:#ffffff;
+
+    padding:40px;
+
+    border-radius:12px;
+
+    text-align:center;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.12);
+
+    transition:box-shadow .3s ease;
+}
+
+.card:hover{
+    box-shadow:0 12px 28px rgba(0,0,0,.18);
+}
+
+/* ===========================
+   Typography
+=========================== */
+
+.logo{
+    width:80px;
+    margin-bottom:15px;
+}
+
+h1{
+    color:#222;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    color:#666;
+    margin-bottom:25px;
+    line-height:1.5;
+}
+
+/* ===========================
+   Navigation
+=========================== */
+
+.menu{
+    width:100%;
+
+    display:flex;
+    flex-direction:column;
+
+    gap:15px;
+}
+
+/* ===========================
+   Forms
+=========================== */
+
+form{
+    width:100%;
+
+    display:flex;
+    flex-direction:column;
+
+    gap:15px;
+}
+
+label{
+    text-align:left;
+    font-weight:600;
+}
+
+input{
+    width:100%;
+
+    padding:12px;
+
+    border:1px solid #ccc;
+
+    border-radius:6px;
+
+    font-size:15px;
+}
+
+input:focus{
+    outline:none;
+    border-color:#2c7be5;
+}
+
+/* ===========================
+   Buttons
+=========================== */
+
+.btn{
+    display:block;
+
+    width:100%;
+
+    padding:14px;
+    margin: 5px;
+
+    text-align:center;
+
+    text-decoration:none;
+
+    border-radius:8px;
+
+    background:#2c7be5;
+
+    color:white;
+
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#1a5fb4;
+    transform:translateY(-2px);
+}
+
+.secondary{
+    background:#6c757d;
+    /* margin: 5px; */
+}
+
+.secondary:hover{
+    background:#5b636a;
+}
+
+.danger{
+    background:#dc3545;
+}
+
+.danger:hover{
+    background:#b02a37;
+}
+
+/* ===========================
+   Tables
+=========================== */
+
+table{
+    width:100%;
+
+    border-collapse:collapse;
+
+    margin-top:20px;
+}
+
+th{
+    background:#2c7be5;
+    color:white;
+}
+
+th,
+td{
+    border:1px solid #ddd;
+    padding:12px;
+    text-align:center;
+}
+
+tr:nth-child(even){
+    background:#f8f8f8;
+}
